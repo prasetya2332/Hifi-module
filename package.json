@@ -1,0 +1,10 @@
+{
+  "name": "hifi-lrclib-mochy-vercel",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Serverless Vercel module untuk Mochy Music (HiFi Lossless FLAC + LRCLIB)",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
